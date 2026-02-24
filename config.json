@@ -1,0 +1,16 @@
+{
+  "channelName": "Protea Channel - Alpha Test",
+  "streamUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+  "autoPlay": true,
+  "autoPlayMuted": true,
+  "lowLatencyMode": true,
+  "ui": {
+    "showDebug": true,
+    "updateIntervalMs": 1000
+  },
+  "player": {
+    "maxBackBufferSeconds": 120,
+    "liveSyncDurationCount": 3,
+    "liveMaxLatencyDurationCount": 10
+  }
+}
