@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Protea Channel | OTT Testbed</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+
+<div class="container">
+  <video id="video" controls playsinline></video>
+
+  <div id="debug-overlay">
+    <div class="header">
+      <div id="channel-title">Protea Channel</div>
+      <div id="status" class="status">INIT</div>
+    </div>
+
+    <div class="row">
+        <span class="label">Resolution</span>
+        <span id="res" class="value">-</span>
+    </div>
+    <div class="row">
+        <span class="label">Bitrate</span>
+        <span id="bitrate" class="value">-</span>
+    </div>
+    <div class="row">
+        <span class="label">Buffer</span>
+        <span id="buffer" class="value">-</span>
+    </div>
+    <div class="row">
+        <span class="label">Latency</span>
+        <span id="latency" class="value">-</span>
+    </div>
+    <div class="row">
+        <span class="label">DVR Window</span>
+        <span id="dvr" class="value">-</span>
+    </div>
+    <div class="row">
+        <span class="label">Dropped Frames</span>
+        <span id="dropped" class="value">-</span>
+    </div>
+    <div class="row">
+        <span class="label">Last Error</span>
+        <span id="last-error" class="value">-</span>
+    </div>
+
+    <div class="controls">
+      <button id="go-live">GO LIVE</button>
+      <button id="copy-debug">COPY LOG</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
